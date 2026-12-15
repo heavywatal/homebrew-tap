@@ -1,7 +1,7 @@
 class Plink2bin < Formula
   desc "Whole genome association analysis toolset"
   homepage "https://www.cog-genomics.org/plink/2.0/"
-  version "2.0.0-a.7.15"
+  version "2.0.0-b.1.6"
   head "https://github.com/chrchang/plink-ng.git", branch: "master"
 
   livecheck do
@@ -15,10 +15,10 @@ class Plink2bin < Formula
 
   if OS.mac?
     url "https://github.com/chrchang/plink-ng/releases/download/v#{version}/plink2_mac_arm64.zip"
-    sha256 "363f898a40e73967323fe3f4996115ea10561a2510914d7771a2e397fe5c9efa"
+    sha256 "411f18908a6d6c3de87d0bb7ebf4508fc4065cfc29d2b0f7ad555aaa6083d51c"
   else
     url "https://github.com/chrchang/plink-ng/releases/download/v#{version}/plink2_linux_avx2.zip"
-    sha256 "62e2846268e1b427c22cc0ed1257cf5b4b1dea27f106d628784bc0aa3bb9d57d"
+    sha256 "3cda9cb3b010cecaf0c06b0185c02e2a6624fe226c928624398c17b837335408"
   end
 
   def install

@@ -1,8 +1,8 @@
 #!/bin/sh
 set -eu
 HERE=$(dirname "$0")
-alpha=$1
-version="2.0.0-a.${alpha}"
+suffix=$1
+version="2.0.0-${suffix}"
 tag="v${version}"
 repo="chrchang/plink-ng"
 prefix="https://github.com/${repo}/releases/download"
